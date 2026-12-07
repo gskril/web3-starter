@@ -8,10 +8,10 @@
     "preview": "vite preview",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"*.{ts,json,html}\""
   },
-  "packageManager": "pnpm@10.15.1",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=22",
-    "pnpm": ">=10"
+    "pnpm": ">=12.26.0"
   },
   "dependencies": {
     "@tanstack/react-query": "5.101.2",
